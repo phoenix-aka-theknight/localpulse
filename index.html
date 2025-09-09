@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hyper-Local Knowledge Network - Project Presentation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .section {
+            animation-delay: 0.2s;
+        }
+        .section:nth-child(even) {
+            animation-delay: 0.4s;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Navigation -->
+    <nav class="gradient-bg text-white py-4 px-6 sticky top-0 z-50 shadow-lg">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold">🌐 LocalPulse</h1>
+            <div class="space-x-6">
+                <a href="#overview" class="hover:text-blue-200 transition-colors">Overview</a>
+                <a href="#features" class="hover:text-blue-200 transition-colors">Features</a>
+                <a href="#system" class="hover:text-blue-200 transition-colors">System</a>
+                <a href="#tech" class="hover:text-blue-200 transition-colors">Technology</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-20 px-6">
+        <div class="max-w-4xl mx-auto text-center fade-in">
+            <h1 class="text-5xl font-bold mb-6">Hyper-Local Knowledge Network</h1>
+            <p class="text-xl mb-8 opacity-90">Connecting Communities Through Localized Information Sharing</p>
+            <div class="bg-white/10 backdrop-blur-sm rounded-lg p-6 inline-block">
+                <p class="text-lg"><strong>Guided by:</strong> Prof. Padma D (Dept of CSE)</p>
+                <p class="text-lg"><strong>Prepared by:</strong> Abhishek M T, Amogh V K, Manjunath S G, Nakul Joshi</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Abstract -->
+    <section id="overview" class="py-16 px-6 section fade-in">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">Project Abstract</h2>
+            <div class="bg-white rounded-xl shadow-lg p-8 card-hover">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-xl font-semibold text-blue-600 mb-4">What is LocalPulse?</h3>
+                        <p class="text-gray-700 leading-relaxed mb-4">
+                            A web application that connects people within specific localities, allowing users to post, search, and categorize location-based information such as services, events, and emergencies.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed">
+                            The system enhances community engagement, reduces misinformation, and strengthens neighborhood bonds through technology.
+                        </p>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-gradient-to-br from-blue-500 to-purple-600 rounded-full w-48 h-48 mx-auto flex items-center justify-center text-white text-6xl">
+                            🏘️
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Objectives -->
+    <section class="py-16 px-6 bg-gray-100 section fade-in">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-gray-800 mb-12 text-center">Project Objectives</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-lg p-6 shadow-md card-hover">
+                    <div class="text-3xl mb-4">📋</div>
+                    <h3 class="font-semibold text-lg mb-3">Structured Knowledge Sharing</h3>
+                    <p class="text-gray-600">Provide a reliable way of sharing hyper-local knowledge with proper organization.</p>
+                </div>
+                <div class="bg-white rounded-lg p-6 shadow-md card-hover">
+                    <div class="text-3xl mb-4">⚡</div>
+                    <h3 class="font-semibold text-lg mb-3">Real-time Updates</h3>
+                    <p class="text-gray-600">Offer instant updates to reduce communication delays in the community.</p>
+                </div>
+                <div class="bg-white rounded-lg p-6 shadow-md card-hover">
+                    <div class="text-3xl mb-4">💾</div>
+                    <h3 class="font-semibold text-lg mb-3">Knowledge Base</h3>
+                    <p class="text-gray-600">Create permanent storage for recurring events and services information.</p>
+                </div>
+                <div class="bg-white rounded-lg p-6 shadow-md card-hover">
+                    <div class="text-3xl mb-4">👥</div>
+                    <h3 class="font-semibold text-lg mb-3">Responsible Participation</h3>
+                    <p class="text-gray-600">Encourage accountability through user profiles and verification systems.</p>
+                </div>
+                <div class="bg-white rounded-lg p-6 shadow-md card-hover">
+                    <div class="text-3xl mb-4">🤝</div>
+                    <h3 class="font-semibold text-lg mb-3">Community Interaction</h3>
+                    <p class="text-gray-600">Strengthen neighborhood bonds using modern technology solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages vs Disadvantages -->
+    <section id="features" class="py-16 px-6 section fade-in">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-gray-800 mb-12 text-center">Advantages & Considerations</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Advantages -->
+                <div class="bg-green-50 rounded-xl p-8 border-l-4 border-green-500">
+                    <h3 class="text-2xl font-bold text-green-700 mb-6 flex items-center">
+                        ✅ Advantages
+                    </h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-3 mt-1">•</span>
+                            <span>Quick access to accurate local information</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-3 mt-1">•</span>
+                            <span>Single platform for announcements, events, and services</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-3 mt-1">•</span>
+                            <span>Reduces misinformation and encourages collaboration</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-3 mt-1">•</span>
+                            <span>User-friendly interface suitable for everyone</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Disadvantages -->
+                <div class="bg-orange-50 rounded-xl p-8 border-l-4 border-orange-500">
+                    <h3 class="text-2xl font-bold text-orange-700 mb-6 flex items-center">
+                        ⚠️ Considerations
+                    </h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <span class="text-orange-500 mr-3 mt-1">•</span>
+                            <span>Reliability depends on user contributions</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-orange-500 mr-3 mt-1">•</span>
+                            <span>Limited to specific localities</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-orange-500 mr-3 mt-1">•</span>
+                            <span>Requires active participation from users</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- System Modules -->
+    <section id="system" class="py-16 px-6 bg-gray-100 section fade-in">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-gray-800 mb-12 text-center">System Modules</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Admin Module -->
+                <div class="bg-white rounded-xl shadow-lg p-8 card-hover">
+                    <div class="text-center mb-6">
+                        <div class="bg-red-100 rounded-full w-16 h-16 mx-auto flex items-center justify-center text-red-600 text-2xl mb-4">
+                            👨‍💼
+                        </div>
+                        <h3 class="text-xl font-bold text-red-600">Admin</h3>
+                    </div>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start">
+                            <span class="text-red-500 mr-2">•</span>
+                            <span>Monitors and manages user activities</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-red-500 mr-2">•</span>
+                            <span>Reviews/removes inappropriate content</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-red-500 mr-2">•</span>
+                            <span>Manages categories and generates reports</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-red-500 mr-2">•</span>
+                            <span>Ensures smooth system functioning</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Contributor Module -->
+                <div class="bg-white rounded-xl shadow-lg p-8 card-hover">
+                    <div class="text-center mb-6">
+                        <div class="bg-blue-100 rounded-full w-16 h-16 mx-auto flex items-center justify-center text-blue-600 text-2xl mb-4">
+                            ✍️
+                        </div>
+                        <h3 class="text-xl font-bold text-blue-600">Contributor</h3>
+                    </div>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start">
+                            <span class="text-blue-500 mr-2">•</span>
+                            <span>Posts local information (services, events)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-blue-500 mr-2">•</span>
+                            <span>Edits and manages contributions</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-blue-500 mr-2">•</span>
+                            <span>Responds to community queries</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-blue-500 mr-2">•</span>
+                            <span>Builds reliable knowledge base</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- User Module -->
+                <div class="bg-white rounded-xl shadow-lg p-8 card-hover">
+                    <div class="text-center mb-6">
+                        <div class="bg-green-100 rounded-full w-16 h-16 mx-auto flex items-center justify-center text-green-600 text-2xl mb-4">
+                            👤
+                        </div>
+                        <h3 class="text-xl font-bold text-green-600">User</h3>
+                    </div>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">•</span>
+                            <span>Browses and searches local information</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">•</span>
+                            <span>Accesses categorized posts quickly</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">•</span>
+                            <span>Provides feedback and reports issues</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">•</span>
+                            <span>Engages with community easily</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack -->
+    <section id="tech" class="py-16 px-6 section fade-in">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-gray-800 mb-12 text-center">Technology Stack</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Software Requirements -->
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <h3 class="text-xl font-bold text-purple-600 mb-6 flex items-center">
+                        💻 Software Requirements
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium mr-3">Frontend</span>
+                            <span>ReactJS, HTML, CSS, JavaScript</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium mr-3">Backend</span>
+                            <span>Node.js, Django</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm font-medium mr-3">Database</span>
+                            <span>MySQL, SQLite, MongoDB</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium mr-3">Tools</span>
+                            <span>VS Code, PyCharm, Chrome/Firefox</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hardware Requirements -->
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <h3 class="text-xl font-bold text-purple-600 mb-6 flex items-center">
+                        🖥️ Hardware Requirements
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <span class="bg-gray-100 text-gray-800 px-3 py-1 rounded-full text-sm font-medium mr-3">CPU</span>
+                            <span>Intel i3 or higher</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="bg-gray-100 text-gray-800 px-3 py-1 rounded-full text-sm font-medium mr-3">RAM</span>
+                            <span>64MB+ (Minimum)</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="bg-gray-100 text-gray-800 px-3 py-1 rounded-full text-sm font-medium mr-3">Storage</span>
+                            <span>80GB+ HDD</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Applications & Scope -->
+    <section class="py-16 px-6 bg-gray-100 section fade-in">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Applications -->
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-800 mb-8">Applications</h2>
+                    <div class="bg-white rounded-xl shadow-lg p-8">
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <span class="text-blue-500 text-xl mr-3">🏘️</span>
+                                <span>Local communities sharing updates on events, services, and emergencies</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-blue-500 text-xl mr-3">🏪</span>
+                                <span>Small businesses and service providers reaching nearby customers</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-blue-500 text-xl mr-3">📢</span>
+                                <span>Central platform for neighborhood communication</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Project Scope -->
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-800 mb-8">Project Scope</h2>
+                    <div class="bg-white rounded-xl shadow-lg p-8">
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <span class="text-green-500 text-xl mr-3">🎯</span>
+                                <span>Centralized and reliable platform for local knowledge sharing</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-500 text-xl mr-3">⚡</span>
+                                <span>Quick, trustworthy, and organized updates</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-500 text-xl mr-3">📂</span>
+                                <span>Categorization ensures easy access to relevant posts</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-500 text-xl mr-3">🔄</span>
+                                <span>User-friendly and adaptable for various communities</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conclusion -->
+    <section class="py-16 px-6 section fade-in">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8">Conclusion</h2>
+            <div class="bg-gradient-to-r from-blue-500 to-purple-600 rounded-xl text-white p-8">
+                <p class="text-lg leading-relaxed mb-6">
+                    The Hyper-Local Knowledge Network enables efficient sharing of community-specific information through real-time, location-based categorization. It encourages verified contributions and active participation while maintaining security and scalability.
+                </p>
+                <p class="text-lg font-semibold">
+                    Future potential includes integration with IoT and smart city platforms! 🚀
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="gradient-bg text-white py-12 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-6">Thank You!</h2>
+            <p class="text-xl mb-8 opacity-90">We appreciate your attention. Questions are welcome!</p>
+            
+            <div class="bg-white/10 backdrop-blur-sm rounded-lg p-8 mb-8">
+                <h3 class="text-2xl font-semibold mb-6 flex items-center justify-center">
+                    📚 References & Resources
+                </h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="space-y-4">
+                        <div class="bg-white/10 rounded-lg p-4 hover:bg-white/20 transition-colors">
+                            <h4 class="font-semibold text-blue-200 mb-2">📖 Knowledge Base</h4>
+                            <a href="https://wikipedia.org" target="_blank" class="text-white hover:text-blue-200 transition-colors block">
+                                • Wikipedia - General Research
+                            </a>
+                        </div>
+                        <div class="bg-white/10 rounded-lg p-4 hover:bg-white/20 transition-colors">
+                            <h4 class="font-semibold text-green-200 mb-2">💻 Technical Resources</h4>
+                            <a href="https://www.geeksforgeeks.org" target="_blank" class="text-white hover:text-green-200 transition-colors block">
+                                • GeeksforGeeks - Programming Concepts
+                            </a>
+                        </div>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="bg-white/10 rounded-lg p-4 hover:bg-white/20 transition-colors">
+                            <h4 class="font-semibold text-purple-200 mb-2">🔧 Development Tools</h4>
+                            <a href="https://www.tutorialspoint.com" target="_blank" class="text-white hover:text-purple-200 transition-colors block">
+                                • TutorialsPoint - Technical Tutorials
+                            </a>
+                        </div>
+                        <div class="bg-white/10 rounded-lg p-4 hover:bg-white/20 transition-colors">
+                            <h4 class="font-semibold text-yellow-200 mb-2">🤖 AI Assistance</h4>
+                            <span class="text-white block">
+                                • ChatGPT - Research & Development Support
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-6 pt-4 border-t border-white/20">
+                    <p class="text-sm text-white/80 text-center">
+                        All resources were used for educational and research purposes in compliance with academic guidelines.
+                    </p>
+                </div>
+            </div>
+            
+            <button onclick="scrollToTop()" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-blue-50 transition-colors">
+                Back to Top ↑
+            </button>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll to top function
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animationPlayState = 'running';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all sections with fade-in class
+        document.querySelectorAll('.fade-in').forEach(section => {
+            section.style.animationPlayState = 'paused';
+            observer.observe(section);
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97c865a0476685bf',t:'MTc1NzQzODg1My4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
